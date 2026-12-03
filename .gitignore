@@ -1,0 +1,32 @@
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*.class
+*.pytest_cache/
+
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Scala, Metals & Scala-CLI Build Artifacts
+.scala-build/
+.metals/
+.bsp/
+.metals-scala-cli/
+target/
+
+# IDE & Editor Configurations
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Runtime Logs
+*.log
+nohup.out
+
+# Operating System Temporary Files
+.DS_Store
+Thumbs.db
